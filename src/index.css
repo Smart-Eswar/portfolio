@@ -1,0 +1,980 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+      background: transparent;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+body{
+    background: rgb(30, 30, 30);
+    color: white;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+#about{
+    height: calc(100vh - 4rem);
+    width: 100vw;
+    /* max-width: 95rem; */
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.aboutContent {
+    /* height: 100vh;
+    width: 100vh; */
+    /* padding:  2rem;
+    font-size: 3rem;
+    font-weight: 300; */
+    /* flex-direction: column; */
+    /* justify-content: center; */
+    display: flex;
+}
+
+.aboutImg{
+    height: 80vh;
+    width: auto;
+    object-fit: cover;
+    /* z-index: -1; */
+    position: absolute;
+    left: 2rem;
+    top: 2rem;
+
+}
+
+.aboutHead{
+    position: absolute;
+    right: 36rem;
+    top: 10rem;
+}
+
+.aboutPara{
+    position: absolute;
+    left: 44rem;
+    top: 13rem;
+    font-size: medium;
+    font-weight: 300;
+}
+
+@media screen and (max-width:840px) {
+    .aboutImg{
+        left: 5rem;
+        top: 0;
+        height: auto;
+        width: 100vw;
+    }
+
+    .aboutHead{
+        left: 1.5rem;
+        top: 37rem;
+    }
+
+    .aboutPara{
+        font-size: 1.5rem;
+        /* width: 25rem; */
+        left: 1.5rem;
+        top: 40rem;
+        /* position: absolute; */
+    }
+}
+
+@media screen and (max-width:480px) {
+
+    .aboutImg{
+        left: 5rem;
+        top: 0rem;
+        height: auto;
+        width: 100vw;
+    }
+
+    .aboutHead{
+        left: 1.5rem;
+        top: 18rem;
+    }
+
+    .aboutPara{
+        font-size: 3vw;
+        /* width: 25rem; */
+        left: 1.5rem;
+        top: 20rem;
+        /* position: absolute; */
+    }
+
+}
+.logo{
+    height: 3rem;
+    width: 3rem;
+    object-fit: cover;
+    /* margin: 1rem; */
+}
+.navbar{
+    height: 5rem;
+    width: 100vw;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 1rem 2rem; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;   
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+.desktopMenuListItem{
+    margin: 1.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.desktopMenuListItem:hover {
+    color: #00bcd4;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #00bcd4;
+}
+
+.dekstopMenuBtn {
+    background: white;
+    color: black;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1rem;
+    border-radius: 2rem;
+}
+
+.dekstopMenuImg {
+    height: 1rem;
+    width: 1rem;
+    object-fit: cover;
+    margin: 0.75rem;
+}
+
+.active {
+    color: #00bcd4;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #00bcd4;
+}
+
+.navMenu{
+position: absolute;
+top: 4rem;
+right: 2rem;
+z-index: 2;
+display: flex;
+flex-direction: column;
+padding: 0.5rem;
+height: fit-content;
+min-width: 15rem;
+background: rgb(40, 40, 40);
+border-radius: 1rem;
+}
+
+.ListItem {
+    color: white;
+    padding: 0.5rem 3rem;
+    margin: 0.25rem;
+    background: rgb(30, 30, 30);
+    border-radius: 0.5rem;
+}
+
+.mobmenu{
+    height: 3rem;
+    width: 3rem;
+    display: none;
+    object-fit: cover;
+}
+
+@media screen and (max-width:840px) {
+    .mobmenu {
+        display: flex;
+    }
+    .desktopMenu {
+        display: none;
+    }
+
+    .dekstopMenuBtn {
+        display: none;
+    }
+}
+#intro{
+height: calc(100vh - 4rem);
+width: 100vw;
+max-width: 80rem;
+margin: 0 auto;
+overflow: hidden;
+position: relative;
+}
+
+.bg{
+    position: absolute;
+    top: 1rem;
+    right: 0;
+    z-index: -1;
+    object-fit: cover;
+    height: 500px;
+}
+
+.introContent {
+    height: 100vh;
+    width: 100vh;
+    padding:  2rem;
+    font-size: 3rem;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hello{
+    font-size: 1.7rem;
+    font-weight: 100;
+}
+
+.introName{
+    color: #00bcd4;
+}
+
+.introPara{
+    font-size: medium;
+    font-weight: 300;
+}
+
+.btn{
+    background: white;
+    margin: 1.5rem 0;
+    padding: 0.40rem 1rem;
+    border: none;
+    border-radius: 1.5rem;
+    cursor: pointer;
+}
+
+.btnImg{
+    height: 1rem;
+    width: 1rem;
+    object-fit: cover;
+    margin: 0 0.10rem;
+    position: relative;
+    top: 0.1rem;
+}
+
+@media screen and (max-width:840px) {
+
+    .introContent{
+        position: absolute;
+        /* top: 0rem; */
+        font-size: 2rem;
+        top: 10rem;
+    }
+
+    .bg{
+        height: auto;
+        width: 100vw;
+        left: 0rem;
+        top: 3rem;
+    }
+
+    .hello{
+        font-size: 4vw;
+    }
+
+    .introPara{
+        font-size: 2.5vw;
+        font-weight: 500;
+    }
+    
+}
+
+@media screen and (max-width:480px) {
+
+    .introContent{
+        position: absolute;
+        /* top: 0rem; */
+        font-size: 1.5rem;
+        top: 5rem;
+    }
+
+    .bg{
+        height: auto;
+        width: 100vw;
+        left: 0rem;
+        top: 3rem;
+    }
+
+    .hello{
+        font-size: 4vw;
+    }
+
+    .introPara{
+        font-size: 2.5vw;
+        font-weight: 500;
+    }
+
+}
+ #skills{
+    height: calc(100vh - 4rem);
+    width: 100vw;
+    max-width: 80rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.skillHead{
+    position: absolute;
+    left: 34rem;
+    top: 2rem;
+}
+
+.skillPara{
+    position: absolute;
+    left: 4rem;
+    top: 7rem;
+    font-size: medium;
+    font-weight: 300;
+}
+
+.htmlImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute;
+    top: 6rem;
+    right: 25rem;
+}
+.cssImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute; 
+    top: 6rem;
+    right: 15rem;
+    
+}
+.jsImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute;
+    top: 6rem;
+    right: 5rem;
+    
+}
+.reactImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute;
+    top: 16rem;
+    right: 20rem;
+}
+
+.bootImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute;
+    top: 16rem;
+    right: 10rem;
+}
+
+.javaImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute;
+    top: 27rem;
+    right: 25rem;
+    
+}
+.springImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute;
+    top: 27rem;
+    right: 15rem;
+    
+}
+.mysqlImg{
+    height: 5rem;
+    width: 5rem;
+    object-fit: cover;
+    position: absolute;
+    top: 27rem;
+    right: 5rem;
+}
+
+
+@media screen and (max-width:840px) {
+
+    .skillHead{
+        left: 2rem;
+    }
+
+        .skillPara{
+            /* left: 2rem; */
+            top: 5rem;
+            font-size: 1.5rem;
+            /* font-size: medium;
+            font-weight: 300; */
+        }
+
+        .htmlImg{
+            height: 7vh;
+            width: auto;
+            object-fit: cover;
+            top: 45rem;
+            left: 4rem;
+        }
+
+        .cssImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 44.5rem;
+            left: 14rem;
+        }
+
+        .jsImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 45rem;
+            left: 24rem;
+        }
+
+        .reactImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 45rem;
+            left: 34rem;
+        }
+
+        .bootImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 50rem;
+            left: 14rem;
+        }
+        
+        .javaImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 55rem;
+            left: 14rem;
+        }
+
+        .springImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 55rem;
+            left: 24rem;
+        }
+
+        .mysqlImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 55rem;
+            left: 34rem;
+        }
+    
+}
+
+@media screen and (max-width:480px) {
+
+    .skillHead{
+        left: 10rem;
+        top: 0rem;
+    }
+
+        .skillPara{
+            /* position: absolute; */
+                /* font-size: 1rem; */
+            left: 2rem;
+            top: 3rem;
+            font-size: 0.75rem;
+            /* font-size: medium;
+            font-weight: 300; */
+        }
+
+        .htmlImg{
+            height: 7vh;
+            width: auto;
+            object-fit: cover;
+            top: 23rem;
+            left: 2rem;
+        }
+
+        .cssImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 22.5rem;
+            left: 7rem;
+        }
+
+        .jsImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 23rem;
+            left: 12rem;
+        }
+        .bootImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 28rem;
+            left: 2rem;
+        }
+        
+        .javaImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 28rem;
+            left: 7rem;
+        }
+
+        .springImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 28rem;
+            left: 12rem;
+        }
+
+        .mysqlImg{
+            height: 8vh;
+            width: auto;
+            object-fit: cover;
+            top: 28rem;
+            left: 17rem;
+        }
+    
+}
+#resume{
+    height: calc(100vh - 4rem);
+    width: 100vw;
+    max-width: 80rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.resumeHead{
+    position: absolute;    
+    top: 15rem;
+    left: 50rem;
+}
+
+.resumePara{
+    position: absolute;    
+    top: 18rem;
+    left: 50rem;
+    font-size: medium;
+    font-weight: 300;
+}
+
+.btn{
+    border-radius: 5px;
+    right: 0.5rem;
+    font-size: medium;
+    font-weight: 600;
+}
+
+.resumeImg{
+        height: 80vh;
+        width: 90vh;
+        object-fit: cover;
+        display: flex;
+        position: relative;
+        top: 3rem;
+        left: 4rem;
+}
+
+@media screen and (max-width:840px) {
+
+    .resumeImg{
+        height: 40rem;
+        width: auto;
+        /* left: 3rem; */
+    }
+
+    .resumeHead{
+        left: 5rem;
+        top: 50rem;
+        font-size: 2rem;
+    }
+
+    .resumePara{
+        position: absolute;
+        left: 5rem;
+        top: 53rem;
+        font-size: 2rem;
+    }
+
+}
+
+@media screen and (max-width:480px) {
+
+    .resumeImg{
+        height: 16rem;
+        width: auto;
+        left: 3rem;
+    }
+
+    .resumeHead{
+        left: 3rem;
+        top: 20rem;
+        /* font-size: 1.5rem; */
+    }
+
+    .resumePara{
+        /* position: absolute; */
+        left: 3rem;
+        top: 24rem;
+        font-size: 1.5rem;
+    }
+/* ----------------------------------------================================================ */
+}
+#project{
+    height: calc(100vh - 4rem);
+    width: 100vw;
+    max-width: 80rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.projectContent{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.projectHead{
+    position: absolute;
+    left: 2rem;
+    top: 5rem;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #00bcd4;
+}
+
+.projectPara{
+    position: absolute;
+    left: 2rem;
+    top: 9rem;
+    font-size: 1.2rem;
+    font-weight: 300;
+    max-width: 40rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+.prEx{
+  display:flex;
+  flex-direction: column;
+    position: absolute;
+    top: 14rem;
+    left: 2rem;
+    max-width: 35rem;
+}
+
+.prEx h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #00bcd4;
+}
+
+.prEx p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    color: #cccccc;
+}
+
+.prEx a {
+    color: #00bcd4;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.prEx a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+.prImg{
+    height: 18rem;
+    width: 20rem;
+    object-fit: fill;
+    position: absolute;
+    top: 6rem;
+    right: 5rem;
+}
+/* 
+.projectImgpuzzle{
+    height: 15rem;
+    width: 23rem;
+    object-fit: cover;
+    position: absolute;
+    top: 12rem;
+    left: 2rem;
+    border-radius: 15px;
+}
+
+.projectImgTodolist{
+  
+    object-fit: cover;
+    
+    border-radius: 15px;
+}
+
+.projectImgDragdrop{
+    height: 15rem;
+    width: 23rem;
+    object-fit: cover;
+    position: absolute;
+    top: 12rem;
+    right: 2rem;
+    border-radius: 15px;
+} */
+
+
+@media screen and (max-width:840px) {
+
+    .projectHead{
+        left: 2rem;
+        top: 2rem;
+        font-size: 1.5rem;
+    }
+
+    .projectPara{
+        font-size: 1rem;
+        left: 2rem;
+        top: 5rem;
+    }
+
+    .prEx{
+        top: 8rem;
+        left: 2rem;
+    }
+
+    .prImg{
+        height: 12rem;
+        width: 15rem;
+        top: 18rem;
+        right: 2rem;
+    }
+
+}
+
+@media screen and (max-width:480px) {
+
+    .projectHead{
+        top: 1rem;
+        left: 1rem;
+        font-size: 1.2rem;
+    }
+
+    .projectPara{
+        top: 3rem;
+        left: 1rem;
+        font-size: 0.8rem;
+    }
+
+    .prEx{
+        top: 5.5rem;
+        left: 1rem;
+        font-size: 0.8rem;
+    }
+
+    .prImg{
+        height: 10rem;
+        width: 12rem;
+        top: 14rem;
+        right: 1rem;
+    }
+
+}
+/* =========================================================================================================== */
+.footer{
+    /* height: calc(100vh - 98rem); */
+    width: 100%;
+    height: 3rem;
+    background: rgb(40, 40, 40);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 300;
+    font-size: medium;
+}
+/* ======================================================================= */
+#contact {
+    height: calc(100vh - 4rem);
+    width: 100vw;
+    max-width: 80rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.contactPage {
+    position: absolute;
+    top: 10rem;  
+    left: 4rem;
+}
+
+.contactDisc {
+    position: absolute;
+    left: 4rem;
+    top: 13rem;
+    font-size: medium;
+    font-weight: 300;
+}
+
+.contactEmail{
+    position: absolute;
+    left: 4rem;
+    top: 18rem;
+    font-size: medium;
+    font-weight: 300;
+}
+
+.contactPhone{
+    position: absolute;
+    left: 4rem;
+    top: 20rem;
+    font-size: medium;
+    font-weight: 300;
+}
+
+.contactForm {
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 60vh;
+    max-width: 60rem;
+    position: absolute;
+    top: 8rem;
+    right: 6rem;
+}
+
+
+
+.name, .email, .msg {
+    font-size: medium;
+    width: 100%;
+    max-width: 40rem;
+    margin: 0.5rem;
+    padding: 0.5rem;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: rgb(40, 40, 40);
+}
+
+.submitBtn {
+    background: white;
+    border: none;
+    padding: 0.75rem 3.5rem;
+    margin: 2rem;
+    border-radius: 0.5rem;
+
+}
+
+.links {
+    
+    flex-wrap: wrap;
+    display: flex;
+}
+
+.link {
+    object-fit: cover;
+    height: 3rem;
+    width: 3rem;
+    margin: 0 0.75rem;
+    /* align-items: center;
+    justify-content: center; */
+}
+
+@media screen and (max-width:840px) {
+   
+    .contactForm{
+            /* position: absolute; */
+            top: 20rem;
+            left: 5rem;
+            height: 40rem;
+            width: auto;
+            object-fit: cover;
+    }
+
+    .contactPage{
+        top: 10rem;
+        left: 2rem;
+    }
+
+    .contactDisc{
+        top: 13rem;
+        left: 2rem;
+        font-size: 1.5rem;
+    }
+
+    .contactEmail{
+        /* position: absolute; */
+        left: 4rem;
+        font-size: 1.5rem;
+    }
+
+    .contactPhone{
+        /* position: absolute; */
+        left: 4rem;
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (max-width:480px) {
+   
+    .contactForm{
+        top: 0;
+        left: 1rem;
+        height: 100vh;
+        width: 80vw;
+    }
+
+    .contactPage{
+        top: 0rem;
+        left: 2rem;
+    }
+
+    .contactDisc{
+        top: 3rem;
+        left: 2rem;
+        font-size: 1rem;
+    }
+
+    .contactEmail{
+        top: 8rem;
+        left: 2rem;
+        font-size: 1rem;
+    }
+
+    .contactPhone{
+        top: 10rem;
+        left: 2rem;
+        font-size: 1rem;
+    }
+}
